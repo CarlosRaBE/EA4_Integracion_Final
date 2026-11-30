@@ -1,0 +1,38 @@
+# Resultados de las pruebas de calidad de datos
+
+## 1. Base de datos de origen: jardineria
+
+- Total de registros: 816.
+- Registros duplicados en las claves principales: no encontrados.
+- Valores nulos en los campos revisados: 0.
+
+## 2. Base de datos staging_jardineria
+
+- Total de registros: 816.
+- Se conservaron las cantidades de registros de las tablas de origen.
+
+## 3. Data Mart: Jardineria_DM
+
+| Tabla | Registros |
+|---|---:|
+| DIM_CLIENTE | 38 |
+| DIM_FECHA | 1371 |
+| DIM_PEDIDO | 115 |
+| DIM_PRODUCTO | 276 |
+| DIM_VENDEDOR | 32 |
+| FACT_VENTAS | 297 |
+
+## 4. Verificaciones de calidad del Data Mart
+
+- Duplicados en las tablas revisadas: no encontrados.
+- Cantidades y precios inválidos: 0 registros.
+- Importes negativos: 0 registros.
+- Ventas sin fecha: 0.
+- Ventas sin producto: 0.
+- Ventas sin cliente: 0.
+- Ventas sin vendedor: 0.
+- Ventas sin pedido: 0.
+
+## 5. Conclusión
+
+Las pruebas ejecutadas no identificaron duplicados en las claves revisadas, valores inválidos en los campos numéricos evaluados ni registros huérfanos en las relaciones de FACT_VENTAS con sus dimensiones. Los resultados respaldan la consistencia de los datos en los controles realizados.
