@@ -36,3 +36,13 @@
 ## 5. Conclusión
 
 Las pruebas ejecutadas no identificaron duplicados en las claves revisadas, valores inválidos en los campos numéricos evaluados ni registros huérfanos en las relaciones de FACT_VENTAS con sus dimensiones. Los resultados respaldan la consistencia de los datos en los controles realizados.
+
+## 6. Verificaciones adicionales de staging_jardineria
+
+- Identificadores duplicados en clientes, pedidos y productos: no encontrados.
+- Identificadores nulos: 0.
+- Cantidades y precios unitarios nulos: 0.
+- Cantidades y precios unitarios inválidos: 0.
+- Pedidos sin correspondencia con clientes: 0.
+
+**Resultado:** las verificaciones realizadas no identificaron anomalías en los campos y relaciones evaluados de la base de datos staging_jardineria.
