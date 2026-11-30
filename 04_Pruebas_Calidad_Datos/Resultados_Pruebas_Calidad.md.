@@ -54,3 +54,11 @@ Las pruebas ejecutadas no identificaron duplicados en las claves revisadas, valo
 - Pagos sin cliente registrado: 0.
 
 **Resultado:** las pruebas confirmaron la correspondencia de los detalles de pedido con sus pedidos y productos, así como la relación de los pagos con los clientes registrados en Staging.
+
+### 8. Verificación y corrección de la carga final del Data Mart
+
+Durante las pruebas de calidad se identificó una diferencia entre los 318 registros de la tabla de detalle en Staging y los registros cargados en FACT_VENTAS. La revisión permitió detectar una duplicidad en el pedido 101, producto FR-67, línea 1, presente dos veces en Staging.
+
+Se corrigió la relación entre las tablas de Staging y DIM_PRODUCTO, utilizando el código comercial del producto para garantizar la correspondencia correcta. Posteriormente, se completó la carga de los registros faltantes y se eliminó la repetición identificada.
+
+El resultado final fue de **317 registros en FACT_VENTAS**, correspondientes a 102 pedidos, 8.530 unidades y un importe total de 217.038,00. La revisión confirmó que la duplicidad identificada en Staging no debía trasladarse al Data Mart.
