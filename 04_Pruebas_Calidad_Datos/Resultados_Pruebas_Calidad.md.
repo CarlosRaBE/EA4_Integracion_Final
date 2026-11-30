@@ -46,3 +46,11 @@ Las pruebas ejecutadas no identificaron duplicados en las claves revisadas, valo
 - Pedidos sin correspondencia con clientes: 0.
 
 **Resultado:** las verificaciones realizadas no identificaron anomalías en los campos y relaciones evaluados de la base de datos staging_jardineria.
+
+## 7. Verificación de relaciones en staging_jardineria
+
+- Detalles de pedido sin pedido registrado: 0.
+- Detalles de pedido sin producto registrado: 0.
+- Pagos sin cliente registrado: 0.
+
+**Resultado:** las pruebas confirmaron la correspondencia de los detalles de pedido con sus pedidos y productos, así como la relación de los pagos con los clientes registrados en Staging.
